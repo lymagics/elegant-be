@@ -24,7 +24,7 @@ dev = [
     "pytest-fail-slow==0.6.0",
     "pytest-repeat==0.9.4",
     "hypothesis==6.177.3",
-    "testcontainers==4.15.0",
+    "testcontainers==4.16.0",
     "psycopg2-binary==2.9.13",
     "black>=26.5.1",
     "flake8>=7.3.0",
